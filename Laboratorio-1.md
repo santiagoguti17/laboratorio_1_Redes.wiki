@@ -15,25 +15,25 @@ En esta simulación, el Cloud representa la conexión a Internet, enlazando la r
 **Servidor (Server-PT)**  
 El servidor está configurado para manejar:
 
-- **DNS (Domain Name System):** Resuelve el dominio disneyplus.com en la dirección IP 208.67.220.220, facilitando que los dispositivos locales encuentren el servidor web.[5]
+- **DNS (Domain Name System):** Resuelve el dominio disneyplus.com en la dirección IP 208.67.220.220, facilitando que los dispositivos locales encuentren el servidor web.[4]
 
-- **HTTP (Hypertext Transfer Protocol):** Proporciona contenido web a los dispositivos clientes cuando acceden a disneyplus.com.[5]
+- **HTTP (Hypertext Transfer Protocol):** Proporciona contenido web a los dispositivos clientes cuando acceden a disneyplus.com.[4]
 
 **Tipos de Redes**
 
 - **LAN (Red de Área Local):**  
-  Una LAN conecta dispositivos dentro de un área limitada, como un hogar. Todos los dispositivos en la red están conectados dentro de la misma LAN, lo que permite una comunicación rápida y eficiente. Facilita el compartir recursos como impresoras, archivos y la conexión a Internet.[5]
+  Una LAN conecta dispositivos dentro de un área limitada, como un hogar. Todos los dispositivos en la red están conectados dentro de la misma LAN, lo que permite una comunicación rápida y eficiente. Facilita el compartir recursos como impresoras, archivos y la conexión a Internet.[4]
 
 - **WLAN (Red de Área Local Inalámbrica):**  
-  Una WLAN extiende los principios de una LAN pero sin cables, lo que es ideal para hogares con dispositivos móviles. Proporciona flexibilidad y movilidad, permitiendo el acceso a Internet desde cualquier lugar de la casa.[5]
+  Una WLAN extiende los principios de una LAN pero sin cables, lo que es ideal para hogares con dispositivos móviles. Proporciona flexibilidad y movilidad, permitiendo el acceso a Internet desde cualquier lugar de la casa.[4]
 
 - **WAN (Red de Área Amplia):**  
-  Una WAN conecta múltiples redes LAN a través de grandes distancias. En la simulación, la WAN conecta la red local con el servidor de DisneyPlus a través del Cloud y el Cable Modem, permitiendo el acceso a recursos y servicios en Internet.[5]
+  Una WAN conecta múltiples redes LAN a través de grandes distancias. En la simulación, la WAN conecta la red local con el servidor de DisneyPlus a través del Cloud y el Cable Modem, permitiendo el acceso a recursos y servicios en Internet.[4]
 
 **Topologías de Red**
 
 - **Topología Estrella:**  
-  En una topología estrella, todos los dispositivos están conectados a un punto central, generalmente un router inalámbrico. Los datos pasan por el router antes de llegar a su destino.[6]
+  En una topología estrella, todos los dispositivos están conectados a un punto central, generalmente un router inalámbrico. Los datos pasan por el router antes de llegar a su destino.[5]
 
   **Ventajas:**
   - Facilidad de administración: Un dispositivo con problemas no afecta a los demás.
@@ -47,10 +47,10 @@ El servidor está configurado para manejar:
 **Arquitecturas y Servicios**
 
 - **DNS (Domain Name System):**  
-  El DNS traduce nombres de dominio en direcciones IP, lo cual es esencial para la navegación web. En la implementación, el servidor DNS resuelve disneyplus.com a 208.67.220.220, permitiendo la conexión sin que el usuario necesite conocer la IP exacta.[5]
+  El DNS traduce nombres de dominio en direcciones IP, lo cual es esencial para la navegación web. En la implementación, el servidor DNS resuelve disneyplus.com a 208.67.220.220, permitiendo la conexión sin que el usuario necesite conocer la IP exacta.[6]
 
 - **DHCP (Dynamic Host Configuration Protocol):**  
-  El DHCP asigna direcciones IP dinámicamente, eliminando la necesidad de configurarlas manualmente. Esto es útil en redes más grandes o con dispositivos que se conectan y desconectan con frecuencia. Implementar DHCP mejora la escalabilidad y la gestión de la red.[5]
+  El DHCP asigna direcciones IP dinámicamente, eliminando la necesidad de configurarlas manualmente. Esto es útil en redes más grandes o con dispositivos que se conectan y desconectan con frecuencia. Implementar DHCP mejora la escalabilidad y la gestión de la red.[4]
 
 - **Arquitectura Cliente-Servidor:**  
   En un modelo cliente-servidor, los dispositivos del hogar actúan como clientes que solicitan recursos (como contenido de DisneyPlus) desde un servidor central. Este modelo centraliza la gestión de recursos y permite a los clientes acceder sin necesidad de almacenar grandes cantidades de datos localmente.[7]
