@@ -68,7 +68,7 @@ El servidor está configurado para manejar:
   - **Capa de Enlace de Datos:** Transmisión de datos entre dos nodos conectados.
   - **Capa de Red (IP):** Maneja direcciones IP.
   - **Capa de Transporte (TCP):** Asegura la transmisión confiable de datos.
-  - **Capa de Aplicación (HTTP):** Maneja los servicios de red utilizados por los usuarios finales.
+  - **Capa de Aplicación,Sesión y Presentación (HTTP):** Maneja los servicios de red utilizados por los usuarios finales.
 
 ## Recomendaciones Adicionales
 
