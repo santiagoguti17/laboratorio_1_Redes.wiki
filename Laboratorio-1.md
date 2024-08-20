@@ -1,13 +1,13 @@
-## ### ## # **Comprensión de los Elementos de la Red**
+## Comprensión de los Elementos de la Red
 
-## **Router Inalámbrico (WRT300N Wireless Router)**  
-El router inalámbrico es el núcleo de la red WLAN, responsable de enrutar el tráfico entre los dispositivos locales e Internet. Tiene dos direcciones IP: una para la red local (192.168.0.1) y otra para la red externa (208.67.220.1), actuando como intermediario entre ambas.[1] Proporciona conectividad inalámbrica para dispositivos móviles y conexión por cable para dispositivos como PC y laptops, lo que es típico en un hogar moderno.
+### Router Inalámbrico (WRT300N Wireless Router)  
+El router inalámbrico es el núcleo de la red WLAN, responsable de enrutar el tráfico entre los dispositivos locales e Internet. Tiene dos direcciones IP: una para la red local (192.168.0.1) y otra para la red externa (208.67.220.1), actuando como intermediario entre ambas.[1] Proporciona conectividad inalámbrica para dispositivos móviles y conexión por cable para dispositivos como PC y laptops, lo que es típico en un hogar moderno.[2]
 
 **Dispositivos en la Red WLAN**  
-Dispositivos como PC, laptop, tablet y smartphone tienen direcciones IP dinámicas. Se implemento DHCP con el fin de mejorar la escalabilidad de la red ya que esto permite una asignación de Ip mas eficiente. [2]
+Dispositivos como PC, laptop, tablet y smartphone tienen direcciones IP dinámicas. Se implemento DHCP con el fin de mejorar la escalabilidad de la red ya que esto permite una asignación de Ip mas eficiente. [3]
 
 **Cable Modem (Cable Modem0)**  
-El Cable Modem conecta la red local con el proveedor de servicios de Internet (ISP), convirtiendo las señales digitales del router en señales adecuadas para la transmisión a través de la red del ISP.[3]
+El Cable Modem conecta la red local con el proveedor de servicios de Internet (ISP), convirtiendo las señales digitales del router en señales adecuadas para la transmisión a través de la red del ISP.[4]
 
 **Cloud (Cloud0)**  
 En esta simulación, el Cloud representa la conexión a Internet, enlazando la red doméstica con un servidor remoto, como el de DisneyPlus, simulando así el tráfico que pasaría por la red pública.
@@ -52,6 +52,7 @@ El servidor está configurado para manejar:
 - **DHCP (Dynamic Host Configuration Protocol):**  
   El DHCP asigna direcciones IP dinámicamente, eliminando la necesidad de configurarlas manualmente. Esto es útil en redes más grandes o con dispositivos que se conectan y desconectan con frecuencia. Implementar DHCP mejora la escalabilidad y la gestión de la red.[4]
 
+
 - **Arquitectura Cliente-Servidor:**  
   En un modelo cliente-servidor, los dispositivos del hogar actúan como clientes que solicitan recursos (como contenido de DisneyPlus) desde un servidor central. Este modelo centraliza la gestión de recursos y permite a los clientes acceder sin necesidad de almacenar grandes cantidades de datos localmente.[7]
 
@@ -77,8 +78,8 @@ El servidor está configurado para manejar:
 ____
 1. A. R. Márquez Mendoza, "Elementos de red para sistemas de comunicación inalámbrica," Universidad Autónoma del Estado de Quintana Roo, Chetumal, México, Jul. 2022. [En línea]. Disponible: https://risisbi.uqroo.mx/bitstream/handle/20.500.12249/3234/TK5103.2.2022-3234.pdf?sequence=3. [Accedido: Ago. 19, 2024].
 2. "La importancia de las conexiones WLAN en las empresas," Alestra. [En línea]. Disponible: https://www.alestra.mx/blog/la-importancia-de-las-conexiones-wlan-en-las-empresas. [Accedido: Ago. 19, 2024].
-3. "¿Qué es un módem?" Profesional Review, 27-Ene-2019. [En línea]. Disponible: https://www.profesionalreview.com/2019/01/27/modem-que-es/. [Accedido: Ago. 19, 2024].
-4. E. Ariganello, Redes Cisco: Guía de estudio para la certificación CCNA 200-301. Madrid, España: Editorial Ra-Ma, 2020.
+3. E. Ariganello, Redes Cisco: Guía de estudio para la certificación CCNA 200-301. Madrid, España: Editorial Ra-Ma, 2020.
+4. "¿Qué es un módem?" Profesional Review, 27-Ene-2019. [En línea]. Disponible: https://www.profesionalreview.com/2019/01/27/modem-que-es/. [Accedido: Ago. 19, 2024].
 5. "Red en estrella," Topologías de Red. [En línea]. Disponible: https://topologiasdered.com/red-en-estrella/. [Accedido: Ago. 19, 2024].
 6. "Cómo traducir la dirección IP de un servidor DNS," Citrix. [En línea]. Disponible: https://docs.netscaler.com/es-es/citrix-adc/current-release/load-balancing/load-balancing-manage-large-scale-deployment/translate-ip-address-of-dns-server.html. [Accedido: Ago. 19, 2024].
 7. "Todo sobre la arquitectura cliente-servidor," Arsys. [En línea]. Disponible: https://www.arsys.es/blog/todo-sobre-la-arquitectura-cliente-servidor. [Accedido: Ago. 19, 2024].
