@@ -1,4 +1,4 @@
-# **Comprensión de los Elementos de la Red**
+## ### ## # **Comprensión de los Elementos de la Red**
 
 ## **Router Inalámbrico (WRT300N Wireless Router)**  
 El router inalámbrico es el núcleo de la red WLAN, responsable de enrutar el tráfico entre los dispositivos locales e Internet. Tiene dos direcciones IP: una para la red local (192.168.0.1) y otra para la red externa (208.67.220.1), actuando como intermediario entre ambas.[1] Proporciona conectividad inalámbrica para dispositivos móviles y conexión por cable para dispositivos como PC y laptops, lo que es típico en un hogar moderno.
