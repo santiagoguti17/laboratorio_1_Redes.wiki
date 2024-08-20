@@ -53,7 +53,7 @@ El servidor está configurado para manejar:
   El DHCP asigna direcciones IP dinámicamente, eliminando la necesidad de configurarlas manualmente. Esto es útil en redes más grandes o con dispositivos que se conectan y desconectan con frecuencia. Implementar DHCP mejora la escalabilidad y la gestión de la red.[4]
 
 
-## - Arquitectura Cliente-Servidor:  
+### - Arquitectura Cliente-Servidor:  
   En un modelo cliente-servidor, los dispositivos del hogar actúan como clientes que solicitan recursos (como contenido de DisneyPlus) desde un servidor central. Este modelo centraliza la gestión de recursos y permite a los clientes acceder sin necesidad de almacenar grandes cantidades de datos localmente.[7]
 
 ## Protocolos y Modelos
