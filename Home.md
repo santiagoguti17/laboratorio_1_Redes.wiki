@@ -1,4 +1,4 @@
-1. Comprensión de los Elementos de la Red
+Comprensión de los Elementos de la Red
 Router Inalámbrico (WRT300N Wireless Router)
 El router inalámbrico es el núcleo de la red WLAN, responsable de enrutar el tráfico entre los dispositivos locales e Internet. Tiene dos direcciones IP: una para la red local (192.168.0.1) y otra para la red externa (208.67.220.1), actuando como intermediario entre ambas.[1] Proporciona conectividad inalámbrica para dispositivos móviles y conexión por cable para dispositivos como PC y laptops, lo que es típico en un hogar moderno.
 
@@ -18,7 +18,7 @@ DNS (Domain Name System): Resuelve el dominio disneyplus.com en la dirección IP
 
 HTTP (Hypertext Transfer Protocol): Proporciona contenido web a los dispositivos clientes cuando acceden a disneyplus.com.[6]
 
-2. Tipos de Redes
+Tipos de Redes
 LAN (Red de Área Local)
 Una LAN conecta dispositivos dentro de un área limitada, como un hogar. Todos los dispositivos en la red están conectados dentro de la misma LAN, lo que permite una comunicación rápida y eficiente. Facilita el compartir recursos como impresoras, archivos y la conexión a Internet.[7]
 
@@ -28,7 +28,7 @@ Una WLAN extiende los principios de una LAN pero sin cables, lo que es ideal par
 WAN (Red de Área Amplia)
 Una WAN conecta múltiples redes LAN a través de grandes distancias. En la simulación, la WAN conecta la red local con el servidor de DisneyPlus a través del Cloud y el Cable Modem, permitiendo el acceso a recursos y servicios en Internet.[7]
 
-3. Topologías de Red
+Topologías de Red
 Topología Estrella
 En una topología estrella, todos los dispositivos están conectados a un punto central, generalmente un router inalámbrico. Los datos pasan por el router antes de llegar a su destino.[8]
 
@@ -42,7 +42,7 @@ Punto único de falla: Si el router falla, toda la red pierde conectividad.
 Otras Topologías
 Existen otras topologías como bus, anillo y malla, pero la topología estrella es la más práctica para un hogar debido a su simplicidad y eficiencia.[8]
 
-4. Arquitecturas y Servicios
+Arquitecturas y Servicios
 DNS (Domain Name System)
 El DNS traduce nombres de dominio en direcciones IP, lo cual es esencial para la navegación web. En la implementación, el servidor DNS resuelve disneyplus.com a 208.67.220.220, permitiendo la conexión sin que el usuario necesite conocer la IP exacta.[10]
 
@@ -52,7 +52,7 @@ El DHCP asigna direcciones IP dinámicamente, eliminando la necesidad de configu
 Arquitectura Cliente-Servidor
 En un modelo cliente-servidor, los dispositivos del hogar actúan como clientes que solicitan recursos (como contenido de DisneyPlus) desde un servidor central. Este modelo centraliza la gestión de recursos y permite a los clientes acceder sin necesidad de almacenar grandes cantidades de datos localmente.[11]
 
-5. Protocolos y Modelos
+Protocolos y Modelos
 TCP/IP (Protocolo de Control de Transmisión/Protocolo de Internet)
 El conjunto de protocolos TCP/IP permite la comunicación en redes como Internet. TCP garantiza la transmisión fiable de datos, mientras que IP se encarga de enrutar los datos. Juntos, aseguran la correcta transmisión de datos entre el cliente y el servidor, como en el caso de DisneyPlus.[12]
 
