@@ -22,13 +22,13 @@ El servidor está configurado para manejar:
 ## Tipos de Redes
 
 ### - LAN (Red de Área Local):  
-  Una LAN conecta dispositivos dentro de un área limitada, como un hogar. Todos los dispositivos en la red están conectados dentro de la misma LAN, lo que permite una comunicación rápida y eficiente. Facilita el compartir recursos como impresoras, archivos y la conexión a Internet.[4]
+  Una LAN conecta dispositivos dentro de un área limitada, como un hogar. Todos los dispositivos en la red están conectados dentro de la misma LAN, lo que permite una comunicación rápida y eficiente. Facilita el compartir recursos como impresoras, archivos y la conexión a Internet.[3]
 
 ### - WLAN (Red de Área Local Inalámbrica): 
-  Una WLAN extiende los principios de una LAN pero sin cables, lo que es ideal para hogares con dispositivos móviles. Proporciona flexibilidad y movilidad, permitiendo el acceso a Internet desde cualquier lugar de la casa.[4]
+  Una WLAN extiende los principios de una LAN pero sin cables, lo que es ideal para hogares con dispositivos móviles. Proporciona flexibilidad y movilidad, permitiendo el acceso a Internet desde cualquier lugar de la casa.[3]
 
 ### - WAN (Red de Área Amplia): 
-  Una WAN conecta múltiples redes LAN a través de grandes distancias. En la simulación, la WAN conecta la red local con el servidor de DisneyPlus a través del Cloud y el Cable Modem, permitiendo el acceso a recursos y servicios en Internet.[4]
+  Una WAN conecta múltiples redes LAN a través de grandes distancias. En la simulación, la WAN conecta la red local con el servidor de DisneyPlus a través del Cloud y el Cable Modem, permitiendo el acceso a recursos y servicios en Internet.[3]
 
 ## Topologías de Red
 
