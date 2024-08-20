@@ -75,7 +75,8 @@ El servidor está configurado para manejar:
 - **Seguridad:** Implementar cifrado WPA2 en el router inalámbrico para proteger la WLAN.
 - **Monitoreo de Red:** Utilizar herramientas de monitoreo de tráfico para asegurar un rendimiento óptimo de la red.
 
-____
+## Referencias
+
 1. A. R. Márquez Mendoza, "Elementos de red para sistemas de comunicación inalámbrica," Universidad Autónoma del Estado de Quintana Roo, Chetumal, México, Jul. 2022. [En línea]. Disponible: https://risisbi.uqroo.mx/bitstream/handle/20.500.12249/3234/TK5103.2.2022-3234.pdf?sequence=3. [Accedido: Ago. 19, 2024].
 2. "La importancia de las conexiones WLAN en las empresas," Alestra. [En línea]. Disponible: https://www.alestra.mx/blog/la-importancia-de-las-conexiones-wlan-en-las-empresas. [Accedido: Ago. 19, 2024].
 3. E. Ariganello, Redes Cisco: Guía de estudio para la certificación CCNA 200-301. Madrid, España: Editorial Ra-Ma, 2020.
