@@ -22,10 +22,10 @@ El servidor está configurado para manejar:
 ## Tipos de Redes
 
 ### - LAN (Red de Área Local):  
-  Una LAN conecta dispositivos dentro de un área limitada, como un hogar. Todos los dispositivos en la red están conectados dentro de la misma LAN, lo que permite una comunicación rápida y eficiente. Facilita el compartir recursos como impresoras, archivos y la conexión a Internet.[3]
+  Una LAN conecta dispositivos dentro de un área limitada, como un hogar. Todos los dispositivos en la red están conectados dentro de la misma LAN, lo que permite una comunicación rápida y eficiente. Facilita el compartir recursos como impresoras, archivos y la conexión a Internet.
 
 ### - WLAN (Red de Área Local Inalámbrica): 
-  Una WLAN extiende los principios de una LAN pero sin cables, lo que es ideal para hogares con dispositivos móviles. Proporciona flexibilidad y movilidad, permitiendo el acceso a Internet desde cualquier lugar de la casa.[3]
+  Una WLAN extiende los principios de una LAN pero sin cables, lo que es ideal para hogares con dispositivos móviles. Proporciona flexibilidad y movilidad, permitiendo el acceso a Internet desde cualquier lugar de la casa.
 
 ### - WAN (Red de Área Amplia): 
   Una WAN conecta múltiples redes LAN a través de grandes distancias. En la simulación, la WAN conecta la red local con el servidor de DisneyPlus a través del Cloud y el Cable Modem, permitiendo el acceso a recursos y servicios en Internet.[3]
@@ -50,7 +50,7 @@ El servidor está configurado para manejar:
   El DNS traduce nombres de dominio en direcciones IP, lo cual es esencial para la navegación web. En la implementación, el servidor DNS resuelve disneyplus.com a 208.67.220.220, permitiendo la conexión sin que el usuario necesite conocer la IP exacta.[6]
 
 ### - DHCP (Dynamic Host Configuration Protocol): 
-  El DHCP asigna direcciones IP dinámicamente, eliminando la necesidad de configurarlas manualmente. Esto es útil en redes más grandes o con dispositivos que se conectan y desconectan con frecuencia. Implementar DHCP mejora la escalabilidad y la gestión de la red.[4]
+  El DHCP asigna direcciones IP dinámicamente, eliminando la necesidad de configurarlas manualmente. Esto es útil en redes más grandes o con dispositivos que se conectan y desconectan con frecuencia. Implementar DHCP mejora la escalabilidad y la gestión de la red.[3]
 
 
 ### - Arquitectura Cliente-Servidor:  
