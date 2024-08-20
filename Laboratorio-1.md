@@ -1,16 +1,16 @@
 ## Comprensión de los Elementos de la Red
 
 ### Router Inalámbrico (WRT300N Wireless Router)  
-El router inalámbrico es el núcleo de la red WLAN, responsable de enrutar el tráfico entre los dispositivos locales e Internet. Tiene dos direcciones IP: una para la red local (192.168.0.1) y otra para la red externa (208.67.220.1), actuando como intermediario entre ambas.[1] Proporciona conectividad inalámbrica para dispositivos móviles y conexión por cable para dispositivos como PC y laptops, lo que es típico en un hogar moderno.[2]
+El router inalámbrico es el responsable de enrutar el tráfico entre los dispositivos locales e Internet. Tiene dos direcciones IP: una para la red local (192.168.0.1) y otra para la red externa (208.67.220.1), actuando como intermediario entre ambas.[1] Proporciona conectividad inalámbrica para dispositivos móviles y conexión por cable para dispositivos como PC y laptops, lo que es típico en una red SOHO.[2]
 
 ### Dispositivos en la Red WLAN
-Dispositivos como PC, laptop, tablet y smartphone tienen direcciones IP dinámicas. Se implemento DHCP con el fin de mejorar la escalabilidad de la red ya que esto permite una asignación de Ip mas eficiente. [3]
+Dispositivos como PC, laptop, tablet y smartphone tienen direcciones IP dinámicas. Se implemento DHCP con el fin de mejorar la escalabilidad de la red ya que esto permite una asignación de IPs mas eficiente. [3]
 
 ### Cable Modem (Cable Modem0) 
-El Cable Modem conecta la red local con el proveedor de servicios de Internet (ISP), convirtiendo las señales digitales del router en señales adecuadas para la transmisión a través de la red del ISP.[4]
+El Cable Modem conecta la red local con el proveedor de servicios de Internet (ISP), modulando las señales digitales del router en señales adecuadas para la transmisión a través de la red del ISP, que en este caso es simulado por el Cloud-PT.[4]
 
 ### Cloud (Cloud0)
-En esta simulación, el Cloud representa la conexión a Internet, enlazando la red doméstica con un servidor remoto, como el de DisneyPlus, simulando así el tráfico que pasaría por la red pública.
+En esta simulación, el Cloud representa la conexión a Internet, enlazando la red doméstica con un servidor remoto, como el de DisneyPlus, simulando así el tráfico que pasaría por una red pública.
 
 ### Servidor (Server-PT)
 El servidor está configurado para manejar:
@@ -33,16 +33,16 @@ El servidor está configurado para manejar:
 ## Topologías de Red
 
 ### - Topología Estrella:
-  En una topología estrella, todos los dispositivos están conectados a un punto central, generalmente un router inalámbrico. Los datos pasan por el router antes de llegar a su destino.[5]
+  En una topología estrella, todos los dispositivos están conectados a un punto central, generalmente un router inalámbrico. Los datos pasan por el router antes de llegar a su destino.Para este caso se identifico algunas ventajas y desventajas de esta topología.[5]
 
   **Ventajas:**
-  - Facilidad de administración: Un dispositivo con problemas no afecta a los demás.
+  - Facil administración: Un dispositivo con problemas no afecta a los demás.
   - Escalabilidad: Es fácil agregar más dispositivos.
 
   **Desventaja:**
   - Punto único de falla: Si el router falla, toda la red pierde conectividad.
 
-  Otras topologías, como bus, anillo y malla, también existen, pero la topología estrella es la más práctica para un hogar debido a su simplicidad y eficiencia.
+  Otras topologías, como bus, anillo y malla, también existen, pero la topología estrella es la más práctica para una SOHO.
 
 ## Arquitecturas y Servicios
 
@@ -54,7 +54,7 @@ El servidor está configurado para manejar:
 
 
 ### - Arquitectura Cliente-Servidor:  
-  En un modelo cliente-servidor, los dispositivos del hogar actúan como clientes que solicitan recursos (como contenido de DisneyPlus) desde un servidor central. Este modelo centraliza la gestión de recursos y permite a los clientes acceder sin necesidad de almacenar grandes cantidades de datos localmente.[7]
+  En un modelo cliente-servidor, los dispositivos del hogar actúan como clientes que solicitan recursos (como contenido de DisneyPlus) aun servidor central. Este modelo centraliza la gestión de recursos y permite a los clientes acceder sin necesidad de almacenar grandes cantidades de datos localmente.[7]
 
 ## Protocolos y Modelos
 
@@ -64,8 +64,8 @@ El servidor está configurado para manejar:
 ### - Modelo OSI (Open Systems Interconnection):
   El modelo OSI describe las funciones de una red en capas[9]:
 
-  - **Capa Física:** Conexiones físicas y medios de transmisión.
-  - **Capa de Enlace de Datos:** Transmisión de datos entre dos nodos conectados.
+  - **Capa Física:** Conexiones físicas y medios de transmisión. Como los cables directos de cobre y coaxial utilizados.
+  - **Capa de Enlace de Datos:** Transmisión de datos entre los nodos conectados.
   - **Capa de Red (IP):** Maneja direcciones IP.
   - **Capa de Transporte (TCP):** Asegura la transmisión confiable de datos.
   - **Capa de Aplicación,Sesión y Presentación (HTTP):** Maneja los servicios de red utilizados por los usuarios finales.
@@ -73,7 +73,6 @@ El servidor está configurado para manejar:
 ## Recomendaciones Adicionales
 
 - **Seguridad:** Implementar cifrado WPA2 en el router inalámbrico para proteger la WLAN.
-- **Monitoreo de Red:** Utilizar herramientas de monitoreo de tráfico para asegurar un rendimiento óptimo de la red.
 
 ## Referencias
 
